@@ -1,0 +1,21 @@
+{
+  "project_dir": ".",
+  "photo": "C:/path/to/your-photo.jpg",
+  "script": "文案.txt",
+  "voice_id": "",
+  "slug": "ai18-avatar-video",
+  "ratio": "16:9",
+  "resolution": "672p",
+  "seconds_max": 15,
+  "split_at": 14.0,
+  "prompt": "一位中年男性坐在电脑桌前，面对镜头自然口播，嘴唇开合与语音同步，表情自然，偶尔眨眼，手势轻微，镜头固定不动，保持照片原始构图与背景。画面中不要出现任何字幕、文字或水印。",
+  "subtitle": {},
+  "cover": {
+    "enable": false,
+    "polish_dir": "",
+    "portrait": "",
+    "crop": "0.20,0.02,0.60,1.0",
+    "mode": "both",
+    "no_cutout": false
+  }
+}
