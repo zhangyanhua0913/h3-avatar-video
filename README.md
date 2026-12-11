@@ -95,5 +95,3 @@ python scripts/compose.py  --config "<项目>/h3config.json"   # 出净片（免
 - **没有的能力先去 92K 找**：`python scripts/findapi.py <关键词>`
 
 成本明细见 `references/cost.md`，踩过的坑见 `references/pitfalls.md`，CLI 安全约定见 `references/92k-cli.md`。
-
-<!-- sync-test 1796993605 -->
